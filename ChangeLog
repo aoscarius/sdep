@@ -1,0 +1,17 @@
+# ChangeLog
+SDEP 0.9.0-rc (released 19-05-2016) Oscar Castello <aoscarius@gmail.com>
+		- A bug-fix on copy of linux source into the image.
+		
+SDEP 0.4.0-beta (released 18-05-2016) Oscar Castello <aoscarius@gmail.com>
+		- Some bug-fix.
+		+ Added the fixing for the ethernet chip, now fully functional enabled at boot. 
+		+ Added the conditional compilation of extra modules with copy of the kernel 
+		  source in the image. This open the possibility of compile all kind of 
+		  kernel extension direct on the ZyBo board at runtime. 
+
+SDEP 0.3.0-alpha (released 13-05-2016) Oscar Castello <aoscarius@gmail.com>
+		- First release candidate of the script with tag 0.13-rc. 
+		  The script download all necessary file to compile a linux kernel and 
+		  u-boot loader	and patch it to run on the ZyBo Board. At last, it create
+		  a SD Card image ready that can be mount and customized or put on a media 
+		  and boot on the board.

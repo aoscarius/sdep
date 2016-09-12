@@ -154,7 +154,7 @@ All values larger than 8-bits must be encoded in little endian format. Actually 
 
 **Co-Author**: Iorio Raffaele
 
-**Git Repository**:  [https://gitlab.com/aoscarius/zybolinux](https://gitlab.com/aoscarius/sdep)
+**Git Repository**:  [https://gitlab.com/aoscarius/sdep](https://gitlab.com/aoscarius/sdep)
    
 ## License
 

@@ -2,8 +2,8 @@
 
 ![Logo SDEP](docs/SDEP.png)
 
-Born during the course of the Embedded System for the final year project, SDEP it's not only a protocol but it is a framework (protocol + library + test suite) for data exchange between two heterogeneous systems with the Probe (Slave) and (HUB) Master roles respectively. Currently, only the USB driver is implemented.
-Every SDEP messages have a four byte header, and a variable size payload. The physical is not a constraint, any serial channel that can provide both read and write primitives is a valid physical.
+Born during the course of the Embedded System for the final year project, SDEP is not only a protocol but it is a framework (protocol + library + test suite) for data exchange between two heterogeneous systems with the Probe (Slave) and HUB (Master) roles respectively. Currently, only the USB driver is implemented.
+All SDEP messages have a four byte header, and a variable size payload. The physical is not a constraint, any serial channel that can provide both read and write primitives is a valid physical.
 More details are into offical [documentation](docs/DS0001-SDEP.pdf "SDEP official documentation") (Italian only) in the repository.
 
 ## 1 - Message Format
